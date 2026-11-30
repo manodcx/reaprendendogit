@@ -1,19 +1,22 @@
 #include <stdio.h>
 
+int soma(int a , int b);
+
 int main(void){
-    int n[3];
+    int x, y;
 
-    float m = 0.0;
+    x = 10;
+    y = 5;
 
-    
+    int (*f)(int, int);
 
-    for(int i = 0; i < 3; i++){
-        scanf("%d", &n[i]);
-    }
-    
-    for(int i = 0; i < 3; i++){
-        printf("%d\n", n[i]);
-    }
+    f = soma;
+
+    printf("%d", f(x,y));
 
     return 0;
+}
+
+int soma(int a, int b){
+    return a + b;
 }
